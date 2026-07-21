@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /*
+   * "Boekenkast" — één doorgevoerde identiteit (geen los licht/donker-thema):
+   * warm perkament/crème als achtergrond, dieprode boekband (bordeaux) als
+   * primary, en een messing/goud accent voor highlights — als een ouderwetse
+   * leeshoek, met zachte afgeronde hoeken.
+   */
+  :root {
+    --background: 38 42% 95%;
+    --foreground: 20 30% 14%;
+    --card: 40 45% 98%;
+    --card-foreground: 20 30% 14%;
+    --popover: 40 45% 98%;
+    --popover-foreground: 20 30% 14%;
+    --primary: 350 55% 30%;
+    --primary-foreground: 40 45% 97%;
+    --secondary: 35 30% 88%;
+    --secondary-foreground: 20 30% 14%;
+    --muted: 35 28% 90%;
+    --muted-foreground: 25 20% 40%;
+    --accent: 42 65% 48%;
+    --accent-foreground: 20 30% 14%;
+    --destructive: 8 70% 45%;
+    --destructive-foreground: 40 45% 97%;
+    --border: 35 25% 83%;
+    --input: 35 25% 83%;
+    --ring: 350 55% 30%;
+    --chart-1: 350 55% 30%;
+    --chart-2: 42 65% 48%;
+    --chart-3: 175 22% 40%;
+    --chart-4: 25 45% 55%;
+    --chart-5: 20 30% 14%;
+    --radius: 0.75rem;
+  }
+  .dark {
+    --background: 38 42% 95%;
+    --foreground: 20 30% 14%;
+    --card: 40 45% 98%;
+    --card-foreground: 20 30% 14%;
+    --popover: 40 45% 98%;
+    --popover-foreground: 20 30% 14%;
+    --primary: 350 55% 30%;
+    --primary-foreground: 40 45% 97%;
+    --secondary: 35 30% 88%;
+    --secondary-foreground: 20 30% 14%;
+    --muted: 35 28% 90%;
+    --muted-foreground: 25 20% 40%;
+    --accent: 42 65% 48%;
+    --accent-foreground: 20 30% 14%;
+    --destructive: 8 70% 45%;
+    --destructive-foreground: 40 45% 97%;
+    --border: 35 25% 83%;
+    --input: 35 25% 83%;
+    --ring: 350 55% 30%;
+    --chart-1: 350 55% 30%;
+    --chart-2: 42 65% 48%;
+    --chart-3: 175 22% 40%;
+    --chart-4: 25 45% 55%;
+    --chart-5: 20 30% 14%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer base {
+  .hero-input::placeholder {
+    color: hsl(var(--primary-foreground) / 0.6);
+  }
+}
+
+@layer components {
+  .nav-link {
+    color: hsl(var(--muted-foreground));
+    transition: color 0.15s;
+  }
+  .nav-link:hover {
+    color: hsl(var(--foreground));
+  }
+  .nav-cta {
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    border-radius: var(--radius);
+    transition: background 0.15s;
+  }
+  .nav-cta:hover {
+    background: hsl(350 55% 24%);
+  }
+}
